@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090711">
+<title>LIXBOOST — Social Dashboard</title>
+<style>
+:root{color-scheme:dark;--bg:#090711;--panel:#141122;--line:#29213e;--muted:#a49bb8;--purple:#9b5cff;--cyan:#39d9ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#28134b 0,transparent 42%),var(--bg);color:#fff;font:15px Inter,Arial,sans-serif}
+header{height:72px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 6%;background:#090711cc;position:sticky;top:0;backdrop-filter:blur(14px)}
+.logo{font-size:23px;font-weight:900;letter-spacing:1px}.logo span{color:var(--purple)}.status{color:#b7f7d0;font-size:12px;border:1px solid #285d48;background:#10291e;padding:8px 12px;border-radius:20px}
+main{max-width:1120px;margin:48px auto;padding:0 22px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:800}.hero h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:14px 0}.gradient{background:linear-gradient(90deg,#fff,#b98aff,#52ddff);color:transparent;background-clip:text}.hero p{color:var(--muted);max-width:620px;line-height:1.7}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:25px 0 34px}.btn{border:0;border-radius:12px;padding:13px 18px;font-weight:800;color:white;background:linear-gradient(100deg,#7540d8,#a34cff);cursor:pointer}.btn.secondary{background:#1b1729;border:1px solid var(--line)}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}.card{background:linear-gradient(145deg,#19142a,#100e1a);border:1px solid var(--line);border-radius:18px;padding:21px}.card small{color:var(--muted)}.card h2{font-size:25px;margin:12px 0 5px}.card p{color:var(--muted);line-height:1.6;margin-bottom:0}.section-title{font-size:22px;margin:38px 0 15px}.tools{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.tool{display:flex;gap:14px;align-items:flex-start}.ico{width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#30204b;font-size:20px;flex-shrink:0}.tool h3{margin:2px 0 7px}.tool p{margin:0;color:var(--muted);line-height:1.55}.notice{border:1px solid #3c3157;background:#171226;padding:16px;border-radius:14px;color:#c9bfd9;line-height:1.6;margin-top:24px}footer{border-top:1px solid var(--line);padding:25px 6%;text-align:center;color:var(--muted);margin-top:55px;font-size:13px}
+@media(max-width:700px){main{margin:34px auto}.grid{grid-template-columns:1fr}.tools{grid-template-columns:1fr}header{padding:0 20px}}
+</style>
+</head>
+<body>
+<header><div class="logo">LIX<span>BOOST</span></div><div class="status">● Tableau de bord prêt</div></header>
+<main>
+<section class="hero">
+<div class="eyebrow">TON ESPACE SOCIAL</div>
+<h1>Fais grandir ta présence.<br><span class="gradient">Plus intelligemment.</span></h1>
+<p>Bienvenue sur LIXBOOST, ton espace pour organiser tes publications, suivre tes résultats et améliorer ta présence sur les réseaux sociaux.</p>
+<div class="actions"><button class="btn" onclick="document.querySelector('#outils').scrollIntoView({behavior:'smooth'})">Découvrir les outils</button><button class="btn secondary" onclick="document.querySelector('#stats').scrollIntoView({behavior:'smooth'})">Voir le tableau de bord</button></div>
+</section>
+<section id="stats" class="grid">
+<div class="card"><small>PUBLICATIONS PLANIFIÉES</small><h2 id="planned">0</h2><p>Garde une vue claire sur tes prochaines publications.</p></div>
+<div class="card"><small>CONTENUS SUIVIS</small><h2 id="tracked">0</h2><p>Centralise les contenus que tu souhaites analyser.</p></div>
+<div class="card"><small>OBJECTIF DE LA SEMAINE</small><h2>Régularité</h2><p>Publie avec un rythme réaliste et constant.</p></div>
+</section>
+<h2 class="section-title" id="outils">Tes outils</h2>
+<section class="tools">
+<div class="card tool"><div class="ico">🗓️</div><div><h3>Calendrier éditorial</h3><p>Prépare tes idées et organise tes prochaines publications.</p></div></div>
+<div class="card tool"><div class="ico">📊</div><div><h3>Suivi des performances</h3><p>Note les vues, commentaires et interactions visibles sur tes publications.</p></div></div>
+<div class="card tool"><div class="ico">💡</div><div><h3>Idées de contenu</h3><p>Garde tes idées de vidéos, photos et publications au même endroit.</p></div></div>
+<div class="card tool"><div class="ico">🎯</div><div><h3>Objectifs</h3><p>Fixe des objectifs simples et mesure tes progrès au fil du temps.</p></div></div>
+</section>
+<div class="notice"><strong>À savoir :</strong> cette première version est une interface statique. Elle ne demande aucun mot de passe et ne se connecte à aucun compte social. Les statistiques affichées sont des exemples à remplacer par tes propres données.</div>
+</main>
+<footer>© 2026 LIXBOOST · Créé pour organiser et suivre ta présence en ligne.</footer>
+</body>
+</html>
